@@ -8,6 +8,7 @@
       "version": "0.1.0+1",
       "dependencies": [
         "animations",
+        "firebase_core",
         "flutter",
         "lottie",
         "material_ui",
@@ -91,6 +92,16 @@
         "meta",
         "sky_engine",
         "vector_math"
+      ]
+    },
+    {
+      "name": "firebase_core",
+      "version": "5.2.0",
+      "dependencies": [
+        "firebase_core_platform_interface",
+        "firebase_core_web",
+        "flutter",
+        "meta"
       ]
     },
     {
@@ -288,6 +299,25 @@
       "name": "characters",
       "version": "1.4.1",
       "dependencies": []
+    },
+    {
+      "name": "firebase_core_web",
+      "version": "4.2.0",
+      "dependencies": [
+        "firebase_core_platform_interface",
+        "meta",
+        "web"
+      ]
+    },
+    {
+      "name": "firebase_core_platform_interface",
+      "version": "8.2.0",
+      "dependencies": [
+        "collection",
+        "flutter",
+        "meta",
+        "plugin_platform_interface"
+      ]
     },
     {
       "name": "async",
